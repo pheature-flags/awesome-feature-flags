@@ -37,6 +37,7 @@ this file.
 * [DeployRamp](https://www.deployramp.com) - Propietary AI-powered platform that automatically wraps risky code changes in feature flags.
 * [Unleash](https://www.getunleash.io/): Open Source real time flags deployment SaSS & SDK (integrated by GitLab CI).
 * [Mainline](https://mainline.dev): Feature flag inventory management with story mapping and delivery flow tracking.
+* [Rayaflow](https://rayaflow.mokhaledd12.workers.dev/?utm_source=awesome_ff2): Hosted feature flag service with a one-line browser SDK, a staging environment promoted to production, and edge-local flag evaluation. Free tier; also self-hostable.
 
 ### Awesome Feature Flags Libraries
 
